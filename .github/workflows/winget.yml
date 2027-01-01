@@ -161,7 +161,7 @@ jobs:
             parents = @($upstreamSha)
           } | ConvertTo-Json -Compress
 
-          $commit = Invoke-RestMethod -Uri "https://api.github.com/repos/$fork/git/commits" -Method Post -Headers $headers -Body $body
+          $commit = Invoke-RestMethod -Uri "https://api.github.com/repos/$fork/git/commits" -Method Post -Headers $headers -Body $commitBody
           Write-Host "Commit: $($commit.sha)"
 
           # Create branch

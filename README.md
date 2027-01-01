@@ -1,4 +1,4 @@
-# Emtypyie.cli@v3.5.0
+# Emtypyie.cli@v3.5.2
 
 ![Emtypyie CLI](Emtypyie.cli.png)
 
@@ -15,7 +15,7 @@ winget install emtypyie.cli
 npm install -g emtypyie-cli
 
 # curl (download release zip directly)
-curl -L -o emtypyie-cli.zip https://github.com/emtypyie/emtypyie.cli/releases/download/v3.5.0/emtypyie-cli-windows-x64-3.5.0.zip
+curl -L -o emtypyie-cli.zip https://github.com/emtypyie/emtypyie.cli/releases/download/v3.5.2/emtypyie-cli-windows-x64-3.5.2.zip
 ```
 
 ## Launch — C CLI
@@ -48,7 +48,7 @@ emtypyie --version   # Same as -v
 emtypyie --upgrade   # Self-update to latest version and restart
 ```
 
-On every launch, the CLI checks for updates in the background and notifies if a new version is available.
+The CLI checks for updates once a day in the background and notifies if a new version is available.
 
 
 
@@ -162,14 +162,14 @@ Single-binary CLI written in C11/C++17, no runtime dependencies.
   - Top-k / temperature sampling
   - `/larpino enable` enters chat mode in the interactive shell
   - `/get larpino@1b` downloads a model from the CDN
-- **Auto-update check:** Background check on startup, `--upgrade` to update
-- **Project subcommands:** `--upgrade`, `-v`, `rebuild`, `verify`, `deps`, `info`
+- **Auto-update check:** Background check, once a day, `--upgrade` to update
+- **Project subcommands:** `--upgrade`, `-v`, `rebuild`, `verify`, `info` (`deps` is npm-only)
 - **Templates:** `/new`, `/init` with python-cli, node-cli, rust-cli
 - **No args:** opens interactive shell (with startup boot animation)
 
 ## Node.js CLI (Root4node)
 
-Published to npm as `emtypyie-cli`. Feature parity with C CLI.
+Published to npm as `emtypyie-cli`. Same commands as the C CLI, plus `/<project> deps`.
 
 - **Install:** `npm install -g emtypyie-cli`
 - **Run:** `emtypyie` or `npx emtypyie-cli`
@@ -200,5 +200,5 @@ Each GitHub release ships three Windows artifacts:
 
 | ZIP | Contents | Source |
 |-----|----------|--------|
-| `emtypyie-cli-windows-x64-3.5.0.zip` | `emtypyie.exe` | Node.js (pkg) — npm release |
-| `emtypyie-cli-native-windows-x64-3.5.0.zip` | `emtypyie.exe` | C native build |
+| `emtypyie-cli-windows-x64-3.5.2.zip` | `emtypyie.exe` | Node.js (pkg) — npm release |
+| `emtypyie-cli-native-windows-x64-3.5.2.zip` | `emtypyie.exe` | C native build |
